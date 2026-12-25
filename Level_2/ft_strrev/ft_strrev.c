@@ -1,31 +1,28 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strrev.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alex <alex@student.42.fr>                  +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/06/29 00:00:00 by alex            #+#    #+#               */
-/*   Updated: 2024/06/29 00:00:00 by alex           ###   ########.fr         */
-/*                                                                            */
-/* ************************************************************************** */
+int ft_strlen(char *str)
+{
+    int i;
 
-char *ft_strrev(char *str) {
-  int i;
-  int j;
-  char tmp;
+    i = 0;
+    while (str[i])
+        i++;
+    return (i);
+}
 
-  i = 0;
-  j = 0;
-  while (str[j])
-    j++;
-  j--;
-  while (i < j) {
-    tmp = str[i];
-    str[i] = str[j];
-    str[j] = tmp;
-    i++;
-    j--;
-  }
-  return (str);
+char *ft_strrev(char *str)
+{
+    int i;
+    int len;
+    char tmp;
+
+    len = ft_strlen(str);
+    i = 0;
+    while (i < len)
+    {
+        tmp = str[i];
+        str[i] = str[len - 1];
+        str[len - 1] = tmp;
+        i++;
+        len--;
+    }
+    return (str);
 }

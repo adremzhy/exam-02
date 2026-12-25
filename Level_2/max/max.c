@@ -1,40 +1,17 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   max.c                                              :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ahiguera <ahiguera@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/03/04 18:24:26 by ahiguera          #+#    #+#             */
-/*   Updated: 2024/03/05 15:02:36 by ahiguera         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
-int	max(int *tab, unsigned int len)
+int max(int *tab, unsigned int len)
 {
-	int				result;
-	unsigned int	i;
+    unsigned int i;
+    int max;
 
-	if (len == 0)
-		return (0);
-	result = tab[0];
-	i = 1;
-	while (i < len)
-	{
-		if (tab[i] > result)
-			result = tab[i];
-		i++;
-	}
-	return (result);
+    if (len == 0)
+        return (0);
+    i = 0;
+    max = tab[i];
+    while (i < len)
+    {
+        if (max < tab[i])
+            max = tab[i];
+        i++;
+    }
+    return (max);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	int	tab[] = {2, 0, 1, 4, 4, 763, 2937};
-
-	printf("%i\n", max(tab, 7));
-	return (0);
-}
- */

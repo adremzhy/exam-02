@@ -1,97 +1,110 @@
-<div align="center">
+# Exam Rank 02 — 42 Prague
 
-# Exam Rank 02 — 42 School 📝🚀
+My preparation for **Exam Rank 02** of the 42 Common Core: 57 functions and programs in C, grouped by the four levels of the exam.
 
-**Every exercise that can appear in the 42 Common Core Exam Rank 02 — solved, explained, and organized by level.**
+I try each exercise on my own first, test the edge cases, then write it again from memory.
 
-Each exercise ships with its original subject, a bilingual explanation (🇬🇧 English / 🇪🇸 Spanish), and a clean C solution written from scratch.
-
-[![Stars](https://img.shields.io/github/stars/alexhiguera/Exam_Rank_02_42_School?style=for-the-badge&logo=github&color=ffcb2b)](https://github.com/alexhiguera/Exam_Rank_02_42_School/stargazers)
-[![Forks](https://img.shields.io/github/forks/alexhiguera/Exam_Rank_02_42_School?style=for-the-badge&logo=github&color=4c8bf5)](https://github.com/alexhiguera/Exam_Rank_02_42_School/network/members)
-[![License](https://img.shields.io/github/license/alexhiguera/Exam_Rank_02_42_School?style=for-the-badge&color=42b983)](./LICENSE)
-[![Language](https://img.shields.io/badge/C-100%25-00599C?style=for-the-badge&logo=c)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![Last commit](https://img.shields.io/github/last-commit/alexhiguera/Exam_Rank_02_42_School?style=for-the-badge&color=blueviolet)](https://github.com/alexhiguera/Exam_Rank_02_42_School/commits)
-
-</div>
-
----
-
-## 📖 About
-
-This repository gathers **all 56 functions and programs** that may show up in **Exam Rank 02** of the 42 Common Core, grouped by the four difficulty levels of the exam.
-
-Every solution is written by me. If you are a 42 student, the best way to use this repo is simple: **read the subject, try to solve it yourself, and only then compare**. The goal is to learn the patterns — not to memorize answers.
-
-> ⚠️ The real exam runs in a closed environment and grades you with the Moulinette. Use these solutions to **understand**, not to copy.
-
-## 🗂️ Repository structure
-
-The exam has 4 levels of increasing difficulty. Each exercise lives in its own folder:
+## Structure
 
 ```
 Level_X/
 └── exercise_name/
-    ├── README.md       # Original subject (English)
-    ├── spanish.md      # Explanation in Spanish 🇪🇸
-    └── exercise.c      # My solution
+    ├── README.md       # Original subject
+    └── exercise.c      # Solution
+
+mysolutions/            # My working files
+└── redo/               # Repeats from memory
 ```
 
-## 📊 Progress — 56 / 56 ✅
+## Progress
 
-| Level 1 🎫            | Level 2 🎫           | Level 3 🎫            | Level 4 🎫            |
-|----------------------|----------------------|----------------------|----------------------|
-| ✅ first_word        | ✅ alpha_mirror      | ✅ add_prime_sum     | ✅ flood_fill        |
-| ✅ fizzbuzz          | ✅ camel_to_snake    | ✅ epur_str          | ✅ fprime            |
-| ✅ putstr            | ✅ do_op             | ✅ expand_str        | ✅ ft_itoa           |
-| ✅ ft_strcpy         | ✅ ft_atoi           | ✅ ft_atoi_base      | ✅ ft_list_foreach   |
-| ✅ ft_strlen         | ✅ ft_strcmp         | ✅ ft_list_size      | ✅ ft_list_remove_if |
-| ✅ ft_swap           | ✅ ft_strcspn        | ✅ ft_range          | ✅ ft_split          |
-| ✅ repeat_alpha      | ✅ ft_strdup         | ✅ ft_rrange         | ✅ rev_wstr          |
-| ✅ rev_print         | ✅ ft_strpbrk        | ✅ hidenp            | ✅ rostring          |
-| ✅ rot_13            | ✅ ft_strrev         | ✅ lcm               | ✅ sort_int_tab      |
-| ✅ rotone            | ✅ ft_strspn         | ✅ paramsum          | ✅ sort_list         |
-| ✅ search_and_replace| ✅ is_power_of_2     | ✅ pgcd              |                      |
-| ✅ ulstr             | ✅ last_word         | ✅ print_hex         |                      |
-|                      | ✅ max               | ✅ rstr_capitalizer  |                      |
-|                      | ✅ print_bits        | ✅ str_capitalizer   |                      |
-|                      | ✅ reverse_bits      | ✅ tab_mult          |                      |
-|                      | ✅ snake_to_camel    |                      |                      |
-|                      | ✅ swap_bits         |                      |                      |
-|                      | ✅ union             |                      |                      |
-|                      | ✅ wdmatch           |                      |                      |
+Levels 1 and 2 contain my own solutions. Levels 3 and 4 still contain the reference solutions, which I replace with mine as I finish them.
 
-**🎯 Total pool: 56 functions / programs** — 12 (L1) · 19 (L2) · 15 (L3) · 10 (L4)
+| Level | Exercises | Solutions in `Level_X/` |
+|---|---|---|
+| Level 1 | 12 | ✅ Mine |
+| Level 2 | 20 | ✅ Mine |
+| Level 3 | 15 | 🔄 In progress |
+| Level 4 | 10 | ⬜ Not started |
 
-## 🚀 How to use it
+### Level 1
 
-1. **Pick an exercise** and open its `README.md` to read the subject.
-2. **Solve it yourself first.** Build with the flags the exam uses:
-   ```bash
-   cc -Wall -Wextra -Werror your_solution.c
-   ```
-3. **Compare** your version with the provided solution and understand the differences.
+- [x] first_word
+- [x] fizzbuzz
+- [x] ft_putstr
+- [x] ft_strcpy
+- [x] ft_strlen
+- [x] ft_swap
+- [x] repeat_alpha
+- [x] rev_print
+- [x] rot_13
+- [x] rotone
+- [x] search_and_replace
+- [x] ulstr
 
-## ⚡ Practice the real exam
+### Level 2
 
-Train under real conditions:
+- [x] alpha_mirror
+- [x] camel_to_snake
+- [x] do_op
+- [x] ft_atoi
+- [x] ft_strcmp
+- [x] ft_strcspn
+- [x] ft_strdup
+- [x] ft_strpbrk
+- [x] ft_strrev
+- [x] ft_strspn
+- [x] inter
+- [x] is_power_of_2
+- [x] last_word
+- [x] max
+- [x] print_bits
+- [x] reverse_bits
+- [x] snake_to_camel
+- [x] swap_bits
+- [x] union
+- [x] wdmatch
 
-- 🖥️ [**42 Exam Simulator** (JCluzet)](https://github.com/JCluzet/42_EXAM) — recreates the exam environment locally.
-- 🧪 [**Grademe**](https://grademe.fr) — online grader for individual exercises.
+### Level 3
 
-## 🤝 Contributing
+- [ ] add_prime_sum
+- [ ] epur_str
+- [ ] expand_str
+- [ ] ft_atoi_base
+- [ ] ft_list_size
+- [ ] ft_range
+- [ ] ft_rrange
+- [ ] hidenp
+- [ ] lcm
+- [ ] paramsum
+- [ ] pgcd
+- [ ] print_hex
+- [ ] rstr_capitalizer
+- [ ] str_capitalizer
+- [ ] tab_mult
 
-Found a bug, a cleaner approach, or a missing edge case? Contributions are welcome — open an issue or a pull request.
+### Level 4
 
-## 📜 License
+- [ ] flood_fill
+- [ ] fprime
+- [ ] ft_itoa
+- [ ] ft_list_foreach
+- [ ] ft_list_remove_if
+- [ ] ft_split
+- [ ] rev_wstr
+- [ ] rostring
+- [ ] sort_int_tab
+- [ ] sort_list
 
-Released under the [MIT License](./LICENSE) — free to use, learn from, and share.
+## Build
 
----
+```bash
+cc -Wall -Wextra -Werror exercise.c
+./a.out "test" | cat -e
+```
 
-<div align="center">
+For exercises that ask for a function, add your own `main` to test it.
 
-If this repo helped you pass, consider leaving a ⭐ — it helps other students find it.
+## Credits
 
-Made with ☕ and a lot of `-Wall -Wextra -Werror` by [**Alex Higuera**](https://github.com/alexhiguera)
-
-</div>
+Based on [Exam_Rank_02_42_School](https://github.com/alexhiguera/Exam_Rank_02_42_School) by Alex Higuera (MIT License): the folder structure, the collected subjects and the original reference solutions.

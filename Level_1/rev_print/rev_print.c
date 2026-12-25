@@ -1,36 +1,32 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   rev_print.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alex <alex@student.42.fr>                  +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/04/02 16:27:42 by alex              #+#    #+#             */
-/*   Updated: 2024/04/02 16:40:53 by alex             ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include <unistd.h>
 
-void	rev_print(char *str)
+int ft_strlen(char *str)
 {
-	int	i;
+    int n;
 
-	i = 0;
-	while (str[i] != 0)
-		i++;
-	i--;
-	while (i >= 0)
-	{
-		write(1, &str[i], 1);
-		--i;
-	}
+    n = 0;
+    while(str[n] != '\0')
+        n++;
+    return (n);
 }
 
-int	main(int argc, char **argv)
+int main(int argc, char **argv)
 {
-	if (argc == 2)
-		rev_print(argv[1]);
-	write(1, "\n", 1);
-	return (0);
+    char *str;
+    int count;
+
+    if (argc != 2)
+    {
+        write(1, "\n", 1);
+        return (1);
+    }
+    str = argv[1];
+    count = ft_strlen(str) - 1;
+    while (count >= 0)
+    {
+        write(1, &str[count], 1);
+        count--;
+    }
+    write(1, "\n", 1);
+    return (0);
 }

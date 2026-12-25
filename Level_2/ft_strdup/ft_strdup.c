@@ -1,35 +1,31 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strdup.c                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alex <alex@student.42.fr>                  +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/04/21 18:52:32 by alex              #+#    #+#             */
-/*   Updated: 2024/04/21 19:08:26 by alex             ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include <stdlib.h>
 
-char	*ft_strdup(char *src)
+int ft_strlen(char *str)
 {
-	char	*dup;
-	int		len;
-	int		i;
+    int i;
 
-	len = 0;
-	while (src[len])
-		len++;
-	dup = malloc(len + 1);
-	if (!dup)
-		return (NULL);
-	i = 0;
-	while (src[i])
-	{
-		dup[i] = src[i];
-		i++;
-	}
-	dup[i] = '\0';
-	return (dup);
+    i = 0;
+    while (str[i])
+        i++;
+    return (i);
+}
+
+char *ft_strdup(char *src)
+{
+    int i;
+    int len;
+    char *dup;
+
+    len = ft_strlen(src);
+    dup = malloc(sizeof(char) * (len + 1));
+    if (dup == NULL)
+        return (NULL);
+    i = 0;
+    while (src[i])
+    {
+        dup[i] = src[i];
+        i++;
+    }
+    dup[i] = '\0';
+    return (dup);
 }

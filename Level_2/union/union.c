@@ -1,41 +1,36 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   union.c                                            :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alex <alex@student.42.fr>                  +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/06/29 00:00:00 by alex            #+#    #+#               */
-/*   Updated: 2024/06/29 00:00:00 by alex           ###   ########.fr         */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include <unistd.h>
 
-void print_union(char *str, int *seen) {
-  int i;
+int main(int argc, char **argv)
+{
+    int i;
+    int seen[256] = {0};
+    unsigned char c;
 
-  i = 0;
-  while (str[i]) {
-    if (!seen[(unsigned char)str[i]]) {
-      seen[(unsigned char)str[i]] = 1;
-      write(1, &str[i], 1);
+    if (argc == 3)
+    {
+        i = 0;
+        while (argv[1][i])
+        {
+            c = argv[1][i];
+            if (seen[c] == 0)
+            {
+                write(1, &c, 1);
+                seen[c] = 1;
+            }
+            i++;
+        }
+        i = 0;
+        while(argv[2][i])
+        {
+            c = argv[2][i];
+            if (seen[c] == 0)
+            {
+                write(1, &c, 1);
+                seen[c] = 1;
+            }
+            i++;
+        }
     }
-    i++;
-  }
-}
-
-int main(int argc, char **argv) {
-  int seen[256];
-  int i;
-
-  i = 0;
-  while (i < 256)
-    seen[i++] = 0;
-  if (argc == 3) {
-    print_union(argv[1], seen);
-    print_union(argv[2], seen);
-  }
-  write(1, "\n", 1);
-  return (0);
+    write(1, "\n", 1);
+    return (0);
 }

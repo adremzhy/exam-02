@@ -1,44 +1,31 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ulstr.c                                            :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: alex <alex@student.42.fr>                  +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/03/22 15:11:24 by alex              #+#    #+#             */
-/*   Updated: 2024/03/22 15:30:11 by alex             ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #include <unistd.h>
 
-void	ulstr(char *str)
+int main(int argc, char **argv)
 {
-	int	i;
+    int i;
+    char c;
 
-	i = 0;
-	while (str[i] != '\0')
-	{
-		if (str[i] >= 'A' && str[i] <= 'Z')
-		{
-			str[i] += 32;
-			write(1, &str[i], 1);
-		}
-		else if (str[i] >= 'a' && str[i] <= 'z')
-		{
-			str[i] -= 32;
-			write(1, &str[i], 1);
-		}
-		else
-			write(1, &str[i], 1);
-		i++;
-	}
-}
-
-int	main(int argc, char **argv)
-{
-	if (argc == 2)
-		ulstr(argv[1]);
-	write(1, "\n", 1);
-	return (0);
+    if (argc == 2)
+    {
+        i = 0;
+        while (argv[1][i])
+        {
+            c = argv[1][i];
+            if (c >= 'a' && c <= 'z')
+            {
+                c = c - 32;
+                write(1, &c, 1);
+            }
+            else if (c >= 'A' && c <= 'Z')
+            {
+                c = c + 32;
+                write(1, &c, 1);
+            }
+            else
+                write(1, &c, 1);
+            i++;
+        }
+    }
+    write(1, "\n", 1);
+    return (0);
 }
